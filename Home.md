@@ -4,9 +4,10 @@ The following are technical instructions that should help developers setup, conf
 ---
 
 ### Requirements
-* `nodejs` - v4.2.1 or higher
-* `npm` - v2.14.7 or higher
-* `mongodb` - v2.6.5 or higher
+* `nodejs` - `v4.2.1` or higher
+* `npm` - `v2.14.7` or higher
+* `mongodb` - `v2.6.5` or higher
+* `AWS account` with Amazon
 
 ##### Optional
 * `gog` - for global script management - [gog](https://www.npmjs.com/package/gog)
