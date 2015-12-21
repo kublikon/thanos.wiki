@@ -2,9 +2,15 @@
 
 The following are configuration parameters that will have to be changed for your project (mostly AWS), inside of the `config.json` file:
 
+#### General
+
+* `mode` - `dev` for local development or `prod` for production.
+
 #### Mongodb
 
 * `salt` - used in mongo to encrypt certain data that is more sensitive. 
+* `mongo_path_dev` - location of your database for local development.
+* `mongo_path_prod` - location of your database for production.
 
 #### AWS
 
