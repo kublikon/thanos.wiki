@@ -9,8 +9,7 @@ The following are configuration parameters that will have to be changed for your
 #### Mongodb
 
 * `salt` - used in mongo to encrypt certain data that is more sensitive. 
-* `mongo_path_dev` - location of your database for local development.
-* `mongo_path_prod` - location of your database for production.
+* `mongo_path` - location of your database (including any credentials).
 
 #### AWS
 
