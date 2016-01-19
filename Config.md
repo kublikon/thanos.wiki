@@ -19,6 +19,6 @@ The following are configuration parameters that will have to be changed for your
 * `aws_bucket` - the bucket in S3 that is used for all images.
 * `aws_region` - the location of your virtual servers.
 * `aws_logging` - allows AWS to log your console (mostly set to false).
-* `aws_s3_domain` - the path to the S3 bucket domain that will be combined with the direct path to an asset.
+* `aws_s3_domain` - the path to the S3 bucket domain that will be combined with the direct path to an image asset (dynamically generated on app startup).
 
 > You can also include `.thanos.config` in your main user directory to overwrite the default `config.json`; this is used mostly for local development.
